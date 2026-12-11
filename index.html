@@ -868,6 +868,9 @@
             display: block;
         }
 
+        .social-mini a svg, .social-link svg { width: 18px; height: 18px; display: block; fill: #fff; }
+        .social-mini a:hover svg, .social-link:hover svg { fill: var(--primary); }
+
         .about-content a {
             color: var(--primary);
             text-decoration: underline;
@@ -1170,6 +1173,7 @@
         @media (max-width: 640px) { .events-empty { padding: 26px 20px; } .past-events { margin-top: 56px; padding-top: 44px; } }
 
         .upcoming-layout { align-items: center; }
+        .events-layout.is-spaced { margin-top: 72px; }
 
         /* ---- Speaker wall ---- */
         .speakers-group + .speakers-group { margin-top: 72px; }
@@ -1182,6 +1186,11 @@
         .speaker-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; background: linear-gradient(90deg, transparent, var(--primary), transparent); z-index: 2; }
         .speaker-card:hover { transform: translateY(-4px); border-color: rgba(210, 255, 2, 0.4); box-shadow: 0 24px 60px var(--shadow), 0 0 40px rgba(210, 255, 2, 0.1); }
         .speaker-card img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+        .speakers-subhead { text-align: center; margin: 56px 0 24px; }
+        .speakers-subhead h4 { font-size: clamp(1.3rem, 2vw, 1.7rem); letter-spacing: -0.03em; margin-bottom: 8px; }
+        .speakers-subhead p { color: rgba(255, 255, 255, 0.72); font-size: 0.95rem; }
+        .speakers-grid.is-single { grid-template-columns: minmax(0, 460px); justify-content: center; }
+        .speaker-card.is-poster img { aspect-ratio: 3 / 4; }
         @media (max-width: 700px) { .speakers-grid { grid-template-columns: 1fr; } .speakers-group + .speakers-group { margin-top: 56px; } }
         @media (prefers-reduced-motion: reduce) { .speaker-card { transition: none; } .speaker-card:hover { transform: none; } }
 
@@ -1242,6 +1251,9 @@
                 <a href="https://discord.gg/ARbJM4Usbz" target="_blank" rel="noreferrer" aria-label="Discord">
                     <img src="./socials/discord.png" alt="Discord" />
                 </a>
+                <a href="https://www.youtube.com/@nullDallas" target="_blank" rel="noreferrer" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
+                </a>
                 <a href="mailto:null.dallas.chapter@gmail.com" aria-label="Email">
                     <img src="./socials/email.png" alt="Email" />
                 </a>
@@ -1282,47 +1294,15 @@
                 </div>
 
                 <div class="events-empty">
-                    <div class="events-layout upcoming-layout">
-                        <div class="events-info">
-                            <span class="events-eyebrow"><span class="live-dot" aria-hidden="true"></span>Event 2 &middot; Next meetup</span>
-                            <h3>null Dallas: Purple Teaming &mdash; Breaking &amp; Hardening</h3>
-                            <div class="past-meta">
-                                <span>Sat, Dec 5, 2026</span>
-                                <span>9 AM - 11 AM CT</span>
-                                <span>Virtual / Online</span>
-                            </div>
-                            <p>
-                                Our 2nd event. An open community session for practitioners, defenders, and security enthusiasts,
-                                on breaking and hardening together. Free and open to all. RSVP required; the Zoom link is provided upon RSVP.
-                            </p>
-
-                            <ul class="events-points">
-                                <li>Free &amp; open to all skill levels</li>
-                                <li>Students and industry practitioners welcome</li>
-                            </ul>
-
-                            <div class="cta-row">
-                                <a class="btn btn-primary" href="https://luma.com/3hbihs5n?tk=JHYBBN" target="_blank" rel="noreferrer">Register on Luma</a>
-                            </div>
-                        </div>
-
-                        <div class="event-embed">
-                            <div class="event-embed-bar">
-                                <span class="embed-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                                <span class="embed-title">~/null-dallas/events/purple-teaming</span>
-                                <span class="embed-status">live</span>
-                            </div>
-                            <div class="event-embed-body">
-                                <p class="embed-loading">Loading event details&hellip;</p>
-                                <iframe
-                                    class="event-iframe"
-                                    src="https://luma.com/embed/event/evt-uXqmDKxbTg1lTgR/simple"
-                                    title="null Dallas Purple Teaming event"
-                                    loading="lazy"
-                                    allow="fullscreen; payment"
-                                ></iframe>
-                            </div>
-                        </div>
+                    <span class="events-eyebrow"><span class="live-dot" aria-hidden="true"></span>Coming soon</span>
+                    <h3>New event coming soon</h3>
+                    <p>
+                        We're lining up the next null Dallas session. Join the community on Discord to hear first,
+                        or submit a talk if you want to be on the stage.
+                    </p>
+                    <div class="cta-row">
+                        <a class="btn btn-primary" href="https://discord.gg/ARbJM4Usbz" target="_blank" rel="noreferrer">Join our Discord</a>
+                        <a class="btn btn-secondary" href="https://sessionize.com/null-dallas9421/" target="_blank" rel="noreferrer">Submit CFP</a>
                     </div>
                 </div>
 
@@ -1333,6 +1313,52 @@
                     </div>
 
                     <div class="events-layout">
+                        <div class="events-info">
+                            <span class="events-eyebrow is-past">Event 2</span>
+                            <h3>null Dallas: Purple Teaming &mdash; Breaking &amp; Hardening</h3>
+                            <div class="past-meta">
+                                <span>Dec 5, 2026</span>
+                                <span>9 AM - 11 AM CT</span>
+                                <span>Virtual / Zoom</span>
+                            </div>
+                            <p>
+                                Our 2nd event. An open community session for practitioners, defenders, and security enthusiasts,
+                                on breaking and hardening together, with four talks and a cross-sector social mixer panel.
+                            </p>
+
+                            <ul class="past-talks">
+                                <li><strong>Francisco Gutierrez</strong>: Hacking Your Car from the OBD-II Port</li>
+                                <li><strong>Igor Korkin, PhD</strong>: Beyond Secure Desktop: Breaking and Hardening Windows Desktop Isolation</li>
+                                <li><strong>Olalekan Adegbite</strong>: Understanding GRC in the age of AI</li>
+                                <li><strong>Vinit Chaskar</strong>: OS Command Injection: From Web Input to System-Level Impact</li>
+                                <li><strong>Social Mixer Panel</strong>: Dr. Shuchi Dhir, Ashidi Joy, Govinda Gautam</li>
+                            </ul>
+
+                            <div class="cta-row">
+                                <a class="btn btn-primary" href="#event-2-speakers">Meet the speakers</a>
+                            </div>
+                        </div>
+
+                        <div class="event-embed">
+                            <div class="event-embed-bar">
+                                <span class="embed-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                <span class="embed-title">~/null-dallas/past-events/purple-teaming</span>
+                                <span class="embed-status is-past">ended</span>
+                            </div>
+                            <div class="event-embed-body">
+                                <p class="embed-loading">Loading event details&hellip;</p>
+                                <iframe
+                                    class="event-iframe"
+                                    src="https://luma.com/3hbihs5n?tk=JHYBBN"
+                                    title="null Dallas Purple Teaming event"
+                                    loading="lazy"
+                                    allow="fullscreen; payment"
+                                ></iframe>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="events-layout is-spaced">
                         <div class="events-info">
                             <span class="events-eyebrow is-past">Kickoff</span>
                             <h3>null Dallas Kickoff Event</h3>
@@ -1409,6 +1435,41 @@
                 <div class="section-head">
                     <h2>Speaker Wall</h2>
                     <p>The people who have taken the stage at null Dallas.</p>
+                </div>
+
+                <div class="speakers-group" id="event-2-speakers">
+                    <div class="speakers-head">
+                        <h3>Event 2: Purple Teaming</h3>
+                        <div class="speakers-meta">
+                            <span>Dec 5, 2026</span>
+                            <span>9 AM CT</span>
+                            <span>Zoom</span>
+                        </div>
+                    </div>
+                    <div class="speakers-grid">
+                        <figure class="speaker-card">
+                            <img src="./speakers/francisco-gutierrez.jpg" alt="Francisco Gutierrez, Security Engineer. Talk: Hacking Your Car from the OBD-II Port. 9 am CT, Dec 5, 2026, Zoom." loading="lazy" />
+                        </figure>
+                        <figure class="speaker-card">
+                            <img src="./speakers/igor-korkin.jpg" alt="Igor Korkin, PhD, Academic and Practical Security Researcher. Talk: Beyond Secure Desktop: Breaking and Hardening Windows Desktop Isolation. 9 am CT, Dec 5, 2026, Zoom." loading="lazy" />
+                        </figure>
+                        <figure class="speaker-card">
+                            <img src="./speakers/olalekan-adegbite.jpg" alt="Olalekan Adegbite, GRC Analyst. Talk: Understanding GRC in the age of AI. 9 am CT, Dec 5, 2026, Zoom." loading="lazy" />
+                        </figure>
+                        <figure class="speaker-card">
+                            <img src="./speakers/vinit-chaskar.jpg" alt="Vinit Chaskar, Cybersecurity Researcher. Talk: OS Command Injection: From Web Input to System-Level Impact. 9 am CT, Dec 5, 2026, Zoom." loading="lazy" />
+                        </figure>
+                    </div>
+
+                    <div class="speakers-subhead">
+                        <h4>Cyber Social Mixer Panel</h4>
+                        <p>Academia, industry, and startup voices on breaking and hardening.</p>
+                    </div>
+                    <div class="speakers-grid is-single">
+                        <figure class="speaker-card is-poster">
+                            <img src="./speakers/cyber-social-mixer-panel.jpg" alt="Cyber Social Mixer at Purple Teaming: Breaking and Hardening. Dec 5, 2026, 9 to 11 am CT. Panelists: Dr. Shuchi Dhir (Academia), Ashidi Joy (Industry), Govinda Gautam (Startup)." loading="lazy" />
+                        </figure>
+                    </div>
                 </div>
 
                 <div class="speakers-group">
@@ -1639,6 +1700,9 @@
                         <div class="involvement-links">
                             <a class="social-link" href="https://www.linkedin.com/company/null-dallas/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
                                 <img src="./socials/linkedin.png" alt="LinkedIn" />
+                            </a>
+                            <a class="social-link" href="https://www.youtube.com/@nullDallas" target="_blank" rel="noreferrer" aria-label="YouTube">
+                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
                             </a>
                         </div>
                     </div>
